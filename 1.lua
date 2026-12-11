@@ -17,7 +17,7 @@
 local AK_EXPIRE_YEAR     = 2027
 local AK_EXPIRE_MONTH    = 01
 local AK_EXPIRE_DAY      = 13
-local AK_OWNER_CONTACT   = "@riskibambela"
+local AK_OWNER_CONTACT   = "@EXEE"
 local AK_EXPIRE_INTERVAL = 3.0
 
 local function AK_FormatExpireDate()
@@ -1374,7 +1374,7 @@ self.UIRoot.TextBlock_High:SetText("BYPASS @riskibambela")
 self.UIRoot.TextBlock_High:SetColorAndOpacity(FSlateColor(FLinearColor(12,10,0,1)))
 end
 if self.UIRoot.TextBlock_Low then
-self.UIRoot.TextBlock_Low:SetText("◀▶BAN◀▶")
+self.UIRoot.TextBlock_Low:SetText("◀▶EXEE JIEE PT1◀▶")
 pcall(function()
 self.UIRoot.TextBlock_Low:SetColorAndOpacity(FSlateColor(FLinearColor(0,9,0,1,1)))
 end)
@@ -1389,7 +1389,7 @@ if not self or not self.UIRoot then return end
 if o_UAQUI then pcall(function() o_UAQUI(self,_,_) end) end
 pcall(function()
 if self.UIRoot.TextBlock_quality then
-self.UIRoot.TextBlock_quality:SetText("◀▶BAN◀▶")
+self.UIRoot.TextBlock_quality:SetText("◀▶EXEE JIEE PT1◀▶")
 pcall(function()
 self.UIRoot.TextBlock_quality:SetColorAndOpacity(FSlateColor(FLinearColor(0,9,0,1,1)))
 end)
