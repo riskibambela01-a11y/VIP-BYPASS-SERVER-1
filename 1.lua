@@ -17,7 +17,7 @@
 local AK_EXPIRE_YEAR     = 2027
 local AK_EXPIRE_MONTH    = 01
 local AK_EXPIRE_DAY      = 13
-local AK_OWNER_CONTACT   = "@EXEE"
+local AK_OWNER_CONTACT   = "BYPASS @EXEE "
 local AK_EXPIRE_INTERVAL = 3.0
 
 local function AK_FormatExpireDate()
